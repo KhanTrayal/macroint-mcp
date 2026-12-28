@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.KhanTrayal/macroint-mcp",
+  "title": "MacroINT MCP",
+  "description": "Remote OAuth 2.1 MCP server for the MacroINT macro & financial dashboard (28 live datasets).",
+  "version": "2.1.0",
+  "websiteUrl": "https://macroint.site",
+  "repository": {
+    "url": "https://github.com/KhanTrayal/macroint-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://macroint.site/mcp"
+    }
+  ]
+}
